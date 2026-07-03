@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dulce Match 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrapper">
+    <section class="panel">
+      <h1>Dulce Match 3</h1>
+
+      <div class="stats">
+        <div>
+          <span>Puntos</span>
+          <strong id="score">0</strong>
+        </div>
+
+        <div>
+          <span>Movimientos</span>
+          <strong id="moves">30</strong>
+        </div>
+      </div>
+
+      <p class="hint">
+        Intercambia dulces vecinos para formar líneas de 3 o más.
+      </p>
+
+      <button id="restartBtn">Reiniciar</button>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board"></div>
+      <div id="message" class="message hidden"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
